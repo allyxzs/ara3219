@@ -1,0 +1,10 @@
+name: ara3219
+version: 0.1.0
+authors:
+  - allyxzs
+description: "Weaving Quote Builder — builds an honest weaving quote from materials, bench time and margin (ARA 3219, Crystal, local-first, EN/PT/ES)"
+license: MIT
+crystal: ">= 1.10.0"
+targets:
+  ara3219:
+    main: src/main.cr
