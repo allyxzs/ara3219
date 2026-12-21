@@ -1,0 +1,33 @@
+{
+ "n": 3219,
+ "name": "Weaving Quote Builder",
+ "function": "builds an honest weaving quote from materials, bench time and margin",
+ "palette": "#a78bfa",
+ "layout": "grid",
+ "port": 32190,
+ "defaults": [
+  72.0,
+  3.0,
+  35.0,
+  30.0
+ ],
+ "result": [
+  230.1,
+  105.0,
+  177.0,
+  115.05
+ ],
+ "inputs": [
+  "Material cost",
+  "Bench hours",
+  "Hourly rate",
+  "Margin (%)"
+ ],
+ "outputs": [
+  "Quote total",
+  "Labour",
+  "Subtotal before margin",
+  "50% deposit"
+ ],
+ "logo_svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 120 120\"><rect width=\"120\" height=\"120\" rx=\"26\" fill=\"#0b0f14\"/><rect x=\"22\" y=\"18\" width=\"76\" height=\"84\" rx=\"6\" fill=\"none\" stroke=\"#a78bfa\" stroke-width=\"7\"/><path d=\"M40 18 V102 M60 18 V102 M80 18 V102 M22 45 H98 M22 72 H98\" stroke=\"#a78bfa\" stroke-width=\"4\"/></svg>"
+}
